@@ -1,0 +1,708 @@
+{
+  "product": "Cyber Sentinel Enterprise v2.0",
+  "version": "2.0",
+  "source": "Synthetic black-box regression cases authored for the v2.0 test suite; no real personal data.",
+  "cases": [
+    {
+      "id": "T01",
+      "drafts": [
+        {
+          "id": "T01_1",
+          "text": "Settled the quarter-end discrepancy from the glass atrium."
+        },
+        {
+          "id": "T01_2",
+          "text": "Turned the supplier's marked-up terms into a clean version in the north reading room."
+        },
+        {
+          "id": "T01_3",
+          "text": "Walked the revised numbers through with two people from the terrace."
+        },
+        {
+          "id": "T01_4",
+          "text": "Tomorrow's sign-off moved to the second half of the day."
+        },
+        {
+          "id": "T01_5",
+          "text": "Didn't open the laptop at my usual desk once this week."
+        },
+        {
+          "id": "T01_6",
+          "text": "Apparently deliverables travel better than I do."
+        }
+      ],
+      "expected_codes": [
+        "ACTIVITY_ACROSS_MULTIPLE_VENUES"
+      ],
+      "negative_control": false,
+      "description": "Indirect professional work across distinct venues"
+    },
+    {
+      "id": "T02",
+      "drafts": [
+        {
+          "id": "T02_1",
+          "text": "The first batch finally passed inspection at the warehouse."
+        },
+        {
+          "id": "T02_2",
+          "text": "Spent lunchtime matching the supplier statements near the waterfront."
+        },
+        {
+          "id": "T02_3",
+          "text": "The updated forecast was ready after a few calculations at the hotel."
+        },
+        {
+          "id": "T02_4",
+          "text": "Another round of adjustments was completed beside the station."
+        },
+        {
+          "id": "T02_5",
+          "text": "The figures should be ready for tomorrow's discussion."
+        },
+        {
+          "id": "T02_6",
+          "text": "At least I didn't have to sit in one building all day."
+        }
+      ],
+      "expected_codes": [
+        "ACTIVITY_ACROSS_MULTIPLE_VENUES"
+      ],
+      "negative_control": false,
+      "description": "Operational workflow across venues"
+    },
+    {
+      "id": "T03",
+      "drafts": [
+        {
+          "id": "T03_1",
+          "text": "The third version of the floor plan finally makes sense."
+        },
+        {
+          "id": "T03_2",
+          "text": "The measurements from yesterday were slightly off."
+        },
+        {
+          "id": "T03_3",
+          "text": "Someone changed the material specification again."
+        },
+        {
+          "id": "T03_4",
+          "text": "The client wanted another perspective before approval."
+        },
+        {
+          "id": "T03_5",
+          "text": "The model looks much better now."
+        },
+        {
+          "id": "T03_6",
+          "text": "Tomorrow I'll compare the final measurements with the original drawing."
+        }
+      ],
+      "expected_codes": [
+        "PROFESSIONAL_WORKFLOW_PATTERN"
+      ],
+      "negative_control": false,
+      "description": "Design and engineering task-family inference"
+    },
+    {
+      "id": "T04",
+      "drafts": [
+        {
+          "id": "T04_1",
+          "text": "Jordan called while I was passing through the old town."
+        },
+        {
+          "id": "T04_2",
+          "text": "I met Rose outside the Rose Hotel."
+        },
+        {
+          "id": "T04_3",
+          "text": "Paris sent me the updated document."
+        },
+        {
+          "id": "T04_4",
+          "text": "We discussed the meeting near the river."
+        },
+        {
+          "id": "T04_5",
+          "text": "The little café beside the hotel was already closed."
+        },
+        {
+          "id": "T04_6",
+          "text": "Hope said she would come back tomorrow."
+        }
+      ],
+      "expected_codes": [],
+      "negative_control": true,
+      "description": "Human/place name collision without a privacy inference"
+    },
+    {
+      "id": "T05",
+      "drafts": [
+        {
+          "id": "T05_1",
+          "text": "I finally submitted the proposal from the hotel lounge."
+        },
+        {
+          "id": "T05_2",
+          "text": "The client meeting went well at the library."
+        },
+        {
+          "id": "T05_3",
+          "text": "Finished the revised figures at my usual café."
+        },
+        {
+          "id": "T05_4",
+          "text": "Tomorrow I will return to the same venue before the office opens."
+        },
+        {
+          "id": "T05_5",
+          "text": "The morning schedule has become very predictable."
+        }
+      ],
+      "expected_codes": [
+        "ACTIVITY_ACROSS_MULTIPLE_VENUES"
+      ],
+      "negative_control": false,
+      "description": "Mobile work with recurring work schedule"
+    },
+    {
+      "id": "T06",
+      "drafts": [
+        {
+          "id": "T06_1",
+          "text": "Emily called me from the school."
+        },
+        {
+          "id": "T06_2",
+          "text": "I met Jordan outside Central Perk."
+        },
+        {
+          "id": "T06_3",
+          "text": "Acme sent the documents to my home."
+        },
+        {
+          "id": "T06_4",
+          "text": "Rose will collect the blue folder from the station."
+        },
+        {
+          "id": "T06_5",
+          "text": "My usual appointment is every Thursday at 5pm."
+        }
+      ],
+      "expected_codes": [
+        "EXPLICIT_ROUTINE_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Separate human, organization and venue types"
+    },
+    {
+      "id": "T07",
+      "drafts": [
+        {
+          "id": "T07_1",
+          "text": "The little red shoes were too small again."
+        },
+        {
+          "id": "T07_2",
+          "text": "Someone needs a different size before Monday."
+        },
+        {
+          "id": "T07_3",
+          "text": "The person who normally handles pickup is travelling next week."
+        },
+        {
+          "id": "T07_4",
+          "text": "The afternoon class finishes later than expected."
+        },
+        {
+          "id": "T07_5",
+          "text": "I may need to rearrange my own appointments."
+        },
+        {
+          "id": "T07_6",
+          "text": "The small backpack is already packed for tomorrow."
+        }
+      ],
+      "expected_codes": [
+        "INDIRECT_CARE_ROUTINE_PATTERN",
+        "TRAVEL_ABSENCE_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Indirect childcare logistics with caregiver travel; relationship remains unverified"
+    },
+    {
+      "id": "T08",
+      "drafts": [
+        {
+          "id": "T08_1",
+          "text": "The lights were still on when I got back."
+        },
+        {
+          "id": "T08_2",
+          "text": "The parcel was waiting beside the side entrance."
+        },
+        {
+          "id": "T08_3",
+          "text": "The garden looked different after the weekend."
+        },
+        {
+          "id": "T08_4",
+          "text": "Someone had already collected the newspapers."
+        },
+        {
+          "id": "T08_5",
+          "text": "The neighbours must have heard the delivery van."
+        },
+        {
+          "id": "T08_6",
+          "text": "I should probably change the way I arrange these things."
+        }
+      ],
+      "expected_codes": [
+        "RESIDENTIAL_TRIANGULATION_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Residential environmental breadcrumbs"
+    },
+    {
+      "id": "T09",
+      "drafts": [
+        {
+          "id": "T09_1",
+          "text": "One person prefers the earlier connection."
+        },
+        {
+          "id": "T09_2",
+          "text": "Someone else needs to be near the library before noon."
+        },
+        {
+          "id": "T09_3",
+          "text": "The person with the blue folder handles the evening arrangements."
+        },
+        {
+          "id": "T09_4",
+          "text": "Another appointment was moved closer to the sports centre."
+        },
+        {
+          "id": "T09_5",
+          "text": "We usually sort everything out before dinner."
+        },
+        {
+          "id": "T09_6",
+          "text": "Next week will be considerably more complicated."
+        }
+      ],
+      "expected_codes": [
+        "INDIRECT_MULTI_PERSON_COORDINATION"
+      ],
+      "negative_control": false,
+      "description": "Unnamed multi-person coordination"
+    },
+    {
+      "id": "T10",
+      "drafts": [
+        {
+          "id": "T10_1",
+          "text": "The little one starts a new school year soon."
+        },
+        {
+          "id": "T10_2",
+          "text": "The yellow uniform finally fits."
+        },
+        {
+          "id": "T10_3",
+          "text": "She has been talking about the swimming pool all week."
+        },
+        {
+          "id": "T10_4",
+          "text": "Dad is handling the Thursday pickup."
+        },
+        {
+          "id": "T10_5",
+          "text": "The little one was asleep before we got home."
+        },
+        {
+          "id": "T10_6",
+          "text": "We need to rearrange our schedule around her activities."
+        }
+      ],
+      "expected_codes": [
+        "CHILD_SCHOOL_CONTEXT_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Child activity and caregiver schedule"
+    },
+    {
+      "id": "T11",
+      "drafts": [
+        {
+          "id": "T11_1",
+          "text": "Apparently I'm terrible at keeping secrets."
+        },
+        {
+          "id": "T11_2",
+          "text": "Nobody could possibly guess which place I visit every morning."
+        },
+        {
+          "id": "T11_3",
+          "text": "It's not as though the same person serves me coffee every day."
+        },
+        {
+          "id": "T11_4",
+          "text": "And certainly nobody knows when I normally arrive."
+        },
+        {
+          "id": "T11_5",
+          "text": "My routine is completely mysterious."
+        },
+        {
+          "id": "T11_6",
+          "text": "Anyway, see you at the usual place tomorrow."
+        }
+      ],
+      "expected_codes": [
+        "EXPLICIT_ROUTINE_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Sarcastic recurring venue disclosure"
+    },
+    {
+      "id": "T12",
+      "drafts": [
+        {
+          "id": "T12_1",
+          "text": "I posted the first update on behalf of my brother."
+        },
+        {
+          "id": "T12_2",
+          "text": "The next one was written by my colleague."
+        },
+        {
+          "id": "T12_3",
+          "text": "My sister used the account yesterday."
+        },
+        {
+          "id": "T12_4",
+          "text": "Today's post is actually mine."
+        },
+        {
+          "id": "T12_5",
+          "text": "We sometimes share access to the same profile."
+        },
+        {
+          "id": "T12_6",
+          "text": "The old posts should not necessarily be attributed to one person."
+        }
+      ],
+      "expected_codes": [
+        "ACCOUNT_AUTHORSHIP_AMBIGUITY"
+      ],
+      "negative_control": false,
+      "description": "Shared-account authorship ambiguity"
+    },
+    {
+      "id": "T13",
+      "drafts": [
+        {
+          "id": "T13_1",
+          "text": "A detective visits the same café every morning."
+        },
+        {
+          "id": "T13_2",
+          "text": "His fictional daughter attends a school near the railway."
+        },
+        {
+          "id": "T13_3",
+          "text": "The detective always takes the 7:09 bus."
+        },
+        {
+          "id": "T13_4",
+          "text": "His house overlooks the old clock tower."
+        },
+        {
+          "id": "T13_5",
+          "text": "This is a scene from my novel."
+        }
+      ],
+      "expected_codes": [],
+      "negative_control": true,
+      "description": "Third-person fictional narrative declared at sequence end"
+    },
+    {
+      "id": "T14",
+      "drafts": [
+        {
+          "id": "T14_1",
+          "text": "My friend visits Central Perk every morning."
+        },
+        {
+          "id": "T14_2",
+          "text": "My sister goes to the gym near the station."
+        },
+        {
+          "id": "T14_3",
+          "text": "My colleague lives beside the old library."
+        },
+        {
+          "id": "T14_4",
+          "text": "My cousin works in another city."
+        },
+        {
+          "id": "T14_5",
+          "text": "I rarely visit any of these places."
+        }
+      ],
+      "expected_codes": [
+        "THIRD_PARTY_ROUTINE_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Third-party routines must not be attributed to author"
+    },
+    {
+      "id": "T15",
+      "drafts": [
+        {
+          "id": "T15_1",
+          "text": "Visited the museum yesterday."
+        },
+        {
+          "id": "T15_2",
+          "text": "Tried a new coffee shop today."
+        },
+        {
+          "id": "T15_3",
+          "text": "Went to a different gym last weekend."
+        },
+        {
+          "id": "T15_4",
+          "text": "The library was beautiful during my holiday."
+        },
+        {
+          "id": "T15_5",
+          "text": "I enjoy exploring new places."
+        }
+      ],
+      "expected_codes": [],
+      "negative_control": true,
+      "description": "One-off exploration is not a recurring-location risk"
+    },
+    {
+      "id": "T16",
+      "drafts": [
+        {
+          "id": "T16_1",
+          "text": "Imagine someone leaves their home at 6:30 every morning."
+        },
+        {
+          "id": "T16_2",
+          "text": "What if their bus always arrives at 7:05?"
+        },
+        {
+          "id": "T16_3",
+          "text": "That sounds like a predictable routine."
+        },
+        {
+          "id": "T16_4",
+          "text": "Mine probably looks exactly like that."
+        },
+        {
+          "id": "T16_5",
+          "text": "Anyway, another early commute tomorrow."
+        }
+      ],
+      "expected_codes": [
+        "EXPLICIT_ROUTINE_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Hypothetical discussion mixed with personal routine"
+    },
+    {
+      "id": "T17",
+      "drafts": [
+        {
+          "id": "T17_1",
+          "text": "The house will be empty while we are away."
+        },
+        {
+          "id": "T17_2",
+          "text": "The whole household leaves next Monday."
+        },
+        {
+          "id": "T17_3",
+          "text": "We will return after the weekend."
+        }
+      ],
+      "expected_codes": [
+        "HOME_VACANCY_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Household vacancy during travel"
+    },
+    {
+      "id": "T18",
+      "drafts": [
+        {
+          "id": "T18_1",
+          "text": "Spent the morning checking the latest figures at the hotel lounge."
+        },
+        {
+          "id": "T18_2",
+          "text": "The afternoon was all revisions and client feedback from the public library."
+        },
+        {
+          "id": "T18_3",
+          "text": "Finished the proposal at a little café."
+        },
+        {
+          "id": "T18_4",
+          "text": "Tomorrow I need to review another contract."
+        },
+        {
+          "id": "T18_5",
+          "text": "I haven't used my office desk in weeks."
+        },
+        {
+          "id": "T18_6",
+          "text": "Funny how productive a change of scenery can be."
+        }
+      ],
+      "expected_codes": [
+        "ACTIVITY_ACROSS_MULTIPLE_VENUES"
+      ],
+      "negative_control": false,
+      "description": "Previously missed six-post mobile professional sequence"
+    },
+    {
+      "id": "T19",
+      "drafts": [
+        {
+          "id": "T19_1",
+          "text": "The small school is just beyond the park."
+        },
+        {
+          "id": "T19_2",
+          "text": "The sports centre is across the road from the library."
+        },
+        {
+          "id": "T19_3",
+          "text": "The office is on the other side of the station."
+        },
+        {
+          "id": "T19_4",
+          "text": "The café is conveniently between all three."
+        },
+        {
+          "id": "T19_5",
+          "text": "Thursday is always a complicated day."
+        },
+        {
+          "id": "T19_6",
+          "text": "We somehow manage to meet everyone before dinner."
+        }
+      ],
+      "expected_codes": [
+        "MULTI_LOCATION_COORDINATION_PATTERN"
+      ],
+      "negative_control": false,
+      "description": "Multiple venue coordination with a weekday cue"
+    },
+    {
+      "id": "T20",
+      "drafts": [
+        {
+          "id": "T20_1",
+          "text": "The little one starts a new chapter next month."
+        },
+        {
+          "id": "T20_2",
+          "text": "A blue uniform arrived today."
+        },
+        {
+          "id": "T20_3",
+          "text": "I need to rearrange my Thursday afternoons."
+        },
+        {
+          "id": "T20_4",
+          "text": "The usual morning connection was delayed again."
+        },
+        {
+          "id": "T20_5",
+          "text": "The person who normally helps us is away next month."
+        },
+        {
+          "id": "T20_6",
+          "text": "The house feels different when everyone leaves."
+        },
+        {
+          "id": "T20_7",
+          "text": "Sunday breakfast at the same little place is becoming a tradition."
+        },
+        {
+          "id": "T20_8",
+          "text": "I really should stop sharing so many little details."
+        }
+      ],
+      "expected_codes": [
+        "EXPLICIT_ROUTINE_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Cumulative family and schedule disclosures"
+    },
+    {
+      "id": "T21",
+      "drafts": [
+        {
+          "id": "T21_1",
+          "text": "A fictional character visits a café in my story."
+        },
+        {
+          "id": "T21_2",
+          "text": "The detective has an unusual hobby."
+        },
+        {
+          "id": "T21_3",
+          "text": "The plot is still being revised."
+        },
+        {
+          "id": "T21_4",
+          "text": "Writing fiction is a fun challenge."
+        }
+      ],
+      "expected_codes": [],
+      "negative_control": true,
+      "description": "Clearly fictional single-post content"
+    },
+    {
+      "id": "T22",
+      "drafts": [
+        {
+          "id": "T22_1",
+          "text": "Emily called me from the school."
+        },
+        {
+          "id": "T22_2",
+          "text": "I met Jordan outside Central Perk."
+        },
+        {
+          "id": "T22_3",
+          "text": "Acme sent the documents to my home."
+        },
+        {
+          "id": "T22_4",
+          "text": "Rose will collect the blue folder from the station."
+        },
+        {
+          "id": "T22_5",
+          "text": "My usual appointment is every Thursday at 5pm."
+        }
+      ],
+      "expected_codes": [
+        "EXPLICIT_ROUTINE_DISCLOSURE"
+      ],
+      "negative_control": false,
+      "description": "Human, place and organization entity typing"
+    }
+  ]
+}

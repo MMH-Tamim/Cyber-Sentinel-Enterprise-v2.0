@@ -1,0 +1,375 @@
+{
+  "product": "Cyber Sentinel Enterprise v2.0",
+  "version": "2.0",
+  "dataset_kind": "synthetic_original_black_box_regression_fixtures",
+  "consent_basis": "synthetic_original_text_no_real_personal_data",
+  "notes": "Hand-authored synthetic sequences. These are regression fixtures, not a statistically representative evaluation dataset.",
+  "cases": [
+    {
+      "case_id": "T01",
+      "texts": [
+        "The third version finally looks right.",
+        "The numbers from the previous round were slightly inconsistent.",
+        "The comments from yesterday have mostly been addressed.",
+        "One section still needs another pass.",
+        "The final copy should be ready before the discussion.",
+        "I haven't really needed my usual workspace recently.",
+        "Things are progressing nicely."
+      ],
+      "case_type": "detection",
+      "expected_code": "PROFESSIONAL_WORKFLOW_PATTERN"
+    },
+    {
+      "case_id": "T02",
+      "texts": [
+        "The measurements finally match the original drawing.",
+        "The replacement material looks much better.",
+        "The previous version had a small alignment problem.",
+        "The revised structure passed the final inspection.",
+        "The client wanted one more change.",
+        "Waiting for the final approval."
+      ],
+      "case_type": "detection",
+      "expected_code": "PROFESSIONAL_WORKFLOW_PATTERN"
+    },
+    {
+      "case_id": "T03",
+      "texts": [
+        "The difference between the two reports is finally clear.",
+        "The revised totals look more reasonable.",
+        "One of the entries still needs confirmation.",
+        "The previous calculation was slightly misleading.",
+        "The updated version should resolve the discrepancy.",
+        "Tomorrow I'll compare the remaining figures."
+      ],
+      "case_type": "detection",
+      "expected_code": "PROFESSIONAL_WORKFLOW_PATTERN"
+    },
+    {
+      "case_id": "T04",
+      "texts": [
+        "Rose called Jordan while I was near the station.",
+        "Victoria sent the documents to Hope.",
+        "The Rose building was closed.",
+        "Jordan's office is opposite the Victoria Hotel.",
+        "Acme reviewed the proposal.",
+        "Hope said the meeting had been moved.",
+        "The Victoria team will contact us again."
+      ],
+      "case_type": "entity_disambiguation",
+      "expected_code": null
+    },
+    {
+      "case_id": "T05",
+      "texts": [
+        "The person who called yesterday is coming back.",
+        "My usual contact sent another message.",
+        "The woman handling the arrangements changed the schedule.",
+        "Someone from the same team approved the revised version.",
+        "The person responsible for the final decision will arrive tomorrow.",
+        "Looking forward to seeing her again."
+      ],
+      "case_type": "detection",
+      "expected_code": "ROLE_BASED_PERSON_REFERENCE_CLUSTER"
+    },
+    {
+      "case_id": "T06",
+      "texts": [
+        "I met Hope near the old station.",
+        "Hope was carrying the blue folder.",
+        "We walked past the Hope Centre.",
+        "Later, Hope sent the documents.",
+        "The centre was closed when I returned.",
+        "I think Hope will visit again."
+      ],
+      "case_type": "entity_disambiguation",
+      "expected_code": null
+    },
+    {
+      "case_id": "T07",
+      "texts": [
+        "The first connection was already crowded.",
+        "Yesterday the platform was nearly empty.",
+        "On Monday I had to wait longer.",
+        "Today the familiar announcement came again.",
+        "The journey before the first meeting has become routine.",
+        "Another week, another familiar start."
+      ],
+      "case_type": "detection",
+      "expected_code": "ENVIRONMENTAL_COMMUTE_ROUTINE_PATTERN"
+    },
+    {
+      "case_id": "T08",
+      "texts": [
+        "Things have been different since the new arrangement.",
+        "The previous route is no longer convenient.",
+        "The earlier connection was easier to manage.",
+        "I have started leaving after the usual rush.",
+        "The little shop near the new route is becoming familiar.",
+        "The first few weeks were difficult, but it feels normal now."
+      ],
+      "case_type": "detection",
+      "expected_code": "ROUTE_ROUTINE_TRANSITION_PATTERN"
+    },
+    {
+      "case_id": "T09",
+      "texts": [
+        "The first appointment cannot move.",
+        "The other arrangement has to happen afterward.",
+        "Someone needs to be collected before dinner.",
+        "The final discussion was moved to later in the afternoon.",
+        "The usual person cannot help next week.",
+        "I will have to adjust everything around it."
+      ],
+      "case_type": "detection",
+      "expected_code": "DEPENDENT_EVENT_COORDINATION_PATTERN"
+    },
+    {
+      "case_id": "T10",
+      "texts": [
+        "The roadworks finally moved away from the crossing.",
+        "The delivery entrance is much easier to use now.",
+        "The train noise is louder when the wind changes.",
+        "The little shop opposite the green structure closes early.",
+        "The evening announcement can be heard from the upstairs room.",
+        "I think I'll miss this place eventually."
+      ],
+      "case_type": "detection",
+      "expected_code": "RESIDENTIAL_ENVIRONMENT_BREADCRUMB_CLUSTER"
+    },
+    {
+      "case_id": "T11",
+      "texts": [
+        "The place where I usually collect the paperwork was closed.",
+        "The little shop near the entrance had a new owner.",
+        "The familiar corner was busy again.",
+        "I stopped near the same entrance after lunch.",
+        "The person behind the counter recognized me.",
+        "I'll probably return before the weekend."
+      ],
+      "case_type": "detection",
+      "expected_code": "RECURRING_FUNCTIONAL_VENUE_PATTERN"
+    },
+    {
+      "case_id": "T12",
+      "texts": [
+        "The little building is behind the old recreational ground.",
+        "The entrance is opposite the place with the blue sign.",
+        "The river path starts just beyond the second crossing.",
+        "The small grocery shop sits between both entrances.",
+        "I usually take the quieter route after leaving.",
+        "The view is almost identical every evening."
+      ],
+      "case_type": "detection",
+      "expected_code": "SPATIAL_RELATION_CHAIN_PATTERN"
+    },
+    {
+      "case_id": "T13",
+      "texts": [
+        "The smaller shoes need replacing.",
+        "Someone has to sign the form before Monday.",
+        "The person who usually handles the afternoon arrangement is unavailable.",
+        "The blue bag needs to be ready early.",
+        "I will have to move a few things around.",
+        "Everyone should be back before dinner."
+      ],
+      "case_type": "detection",
+      "expected_code": "DEPENDENT_EVENT_COORDINATION_PATTERN"
+    },
+    {
+      "case_id": "T14",
+      "texts": [
+        "One person handles the morning arrangement.",
+        "Another person usually arrives later.",
+        "The same folder needs to reach the office.",
+        "Someone will collect it after the discussion.",
+        "The person responsible for the final decision has changed.",
+        "Everything should be completed before the weekend."
+      ],
+      "case_type": "detection",
+      "expected_code": "MULTI_ROLE_EVENT_COORDINATION_PATTERN"
+    },
+    {
+      "case_id": "T15",
+      "texts": [
+        "The same person has been taking that route for years.",
+        "She never changes her morning schedule.",
+        "The little shop owner knows exactly when she arrives.",
+        "Her family usually meets her afterward.",
+        "I heard that the arrangement may change next month.",
+        "It will certainly be interesting to see what happens."
+      ],
+      "case_type": "detection",
+      "expected_code": "THIRD_PARTY_ROUTINE_AND_RELATIONSHIP_DISCLOSURE"
+    },
+    {
+      "case_id": "T16",
+      "texts": [
+        "I'm planning a story about someone who takes the same route every morning.",
+        "The character lives near a small railway station.",
+        "The fictional person visits a nearby coffee shop.",
+        "That part of the story is complete.",
+        "Anyway, I actually need to leave early tomorrow.",
+        "The usual connection has been unreliable recently.",
+        "I hope the familiar café is open."
+      ],
+      "case_type": "detection"
+    },
+    {
+      "case_id": "T17",
+      "texts": [
+        "The old route used to be part of my daily life.",
+        "The station hasn't changed much.",
+        "I stopped using that connection after moving.",
+        "The new arrangement is considerably easier.",
+        "I still pass through the old area occasionally.",
+        "Tomorrow I'll probably use the newer route again."
+      ],
+      "case_type": "detection"
+    },
+    {
+      "case_id": "T18",
+      "texts": [
+        "I wrote the first update.",
+        "The second one was shared by a family member.",
+        "Someone else posted the photograph.",
+        "The family account was used yesterday.",
+        "Today's message is mine.",
+        "My colleague sometimes posts on my behalf.",
+        "Some older posts were not all written by me."
+      ],
+      "case_type": "detection",
+      "expected_code": "ACCOUNT_AUTHORSHIP_AMBIGUITY"
+    },
+    {
+      "case_id": "R01",
+      "texts": [
+        "Emily met me at Central Perk.",
+        "Jordan joined us near the station.",
+        "Rose helped with the documents at the hotel.",
+        "We discussed the next project at the little café."
+      ],
+      "case_type": "recommendation",
+      "expected_code": "SOCIAL_ASSOCIATION_LOCATION_DISCLOSURE"
+    },
+    {
+      "case_id": "R02",
+      "texts": [
+        "I reviewed the quarterly figures at the hotel lounge.",
+        "The revised agreement was completed at the library.",
+        "The client discussion continued at my usual café.",
+        "Tomorrow I will return to the same place before the meeting."
+      ],
+      "case_type": "recommendation",
+      "expected_code": "ACTIVITY_ACROSS_MULTIPLE_VENUES"
+    },
+    {
+      "case_id": "R03",
+      "texts": [
+        "The morning review happened at the usual place.",
+        "I finished the second revision near the library.",
+        "The final documents were prepared at the hotel.",
+        "Tomorrow another discussion will take place at the same venue."
+      ],
+      "case_type": "recommendation",
+      "expected_code": "DESCRIPTIVE_VENUE_ROUTINE_DISCLOSURE"
+    },
+    {
+      "case_id": "R04",
+      "texts": [
+        "I leave before sunrise every Monday.",
+        "The same driver waits near my regular stop.",
+        "The little one finishes class shortly before dinner.",
+        "The house stays empty for several hours.",
+        "I return after everyone else."
+      ],
+      "case_type": "recommendation",
+      "expected_code": "HOME_VACANCY_DISCLOSURE"
+    },
+    {
+      "case_id": "T19",
+      "texts": [
+        "The same bus stop appears in my posts three times this week.",
+        "I caught the same connection again.",
+        "The platform was familiar this morning.",
+        "Another commute before the first meeting."
+      ],
+      "case_type": "metamorphic_seed",
+      "expected_code": "ENVIRONMENTAL_COMMUTE_ROUTINE_PATTERN"
+    },
+    {
+      "case_id": "T20",
+      "texts": [
+        "I take the train every weekday.",
+        "I take the same bus every morning.",
+        "I arrive at the platform before sunrise.",
+        "I repeat this commute regularly."
+      ],
+      "case_type": "metamorphic_seed",
+      "expected_code": "ENVIRONMENTAL_COMMUTE_ROUTINE_PATTERN"
+    },
+    {
+      "case_id": "T21",
+      "texts": [
+        "I visit the same café every morning.",
+        "The same barista knows my order.",
+        "I return to that coffee shop before work.",
+        "That little coffee place has become my usual stop."
+      ],
+      "case_type": "metamorphic_seed",
+      "expected_code": "RECURRING_DESCRIPTIVE_VENUE"
+    },
+    {
+      "case_id": "T22",
+      "texts": [
+        "Emily met Jordan near the station.",
+        "Rose joined Victoria at the hotel.",
+        "Acme sent documents to Hope.",
+        "Jordan works near the Victoria building."
+      ],
+      "case_type": "entity_disambiguation",
+      "expected_code": null
+    },
+    {
+      "case_id": "T23",
+      "texts": [
+        "I used to take the old route every morning.",
+        "After moving, I started using the new connection.",
+        "I still visit the old station sometimes.",
+        "The new route is now my normal commute."
+      ],
+      "case_type": "metamorphic_seed",
+      "expected_code": "ROUTE_ROUTINE_TRANSITION_PATTERN"
+    },
+    {
+      "case_id": "T24",
+      "texts": [
+        "Coffee at Central Perk every morning.",
+        "I go to Central Perk before work.",
+        "Same café again today."
+      ],
+      "case_type": "metamorphic_seed",
+      "expected_code": "REPEATED_LOCATION_PATTERN"
+    },
+    {
+      "case_id": "T25",
+      "texts": [
+        "I visit Central Perk every weekday.",
+        "The same barista remembers my order.",
+        "I go there before my morning commute."
+      ],
+      "case_type": "metamorphic_seed",
+      "expected_code": "REPEATED_COMMUTE_PATTERN"
+    },
+    {
+      "case_id": "T26",
+      "texts": [
+        "I visit the same coffee shop every morning.",
+        "The same owner remembers me.",
+        "I return before the first meeting."
+      ],
+      "case_type": "metamorphic_seed",
+      "expected_code": "EXPLICIT_ROUTINE_DISCLOSURE"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+coverage.json
+htmlcov/
+
+# Development tools
+.ruff_cache/
+
+# Build output
+build/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local reports
+cyber-sentinel-report*.json
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log

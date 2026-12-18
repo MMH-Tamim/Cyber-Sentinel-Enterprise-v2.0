@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Local-first, multi-post social media privacy review.">
+  <title>Cyber Sentinel Enterprise v2.0</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="/static/js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Cyber Sentinel Enterprise v2.0 home">
+      <span class="brand-mark" aria-hidden="true">CS</span>
+      <span class="brand-copy"><strong>Cyber Sentinel Enterprise v2.0</strong><small>Pre-publication privacy review</small></span>
+    </a>
+    <div class="topbar-meta"><span class="local-pill"><i></i> LOCAL PROCESSING</span><button class="button button-secondary theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to white mode">Switch to white mode</button><span class="version">v2.0</span></div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div class="eyebrow">PRIVATE BY DESIGN · SEQUENCE-AWARE REVIEW</div>
+      <h1>See what your posts reveal <span>together.</span></h1>
+      <p>Review multiple drafts as a sequence. Identify repeated places, routines, work and family clues, contact details, and combinations that could expose more than any single post.</p>
+      <div class="trust-row"><span><b></b> Runs on this computer</span><span><b></b> No account required</span><span><b></b> No external AI API</span></div>
+    </section>
+
+    <section class="workspace card" aria-labelledby="draft-heading">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / INPUT</div><h2 id="draft-heading">Your draft sequence</h2><p>Put one draft in each block. Separate drafts with a blank line.</p></div>
+        <div class="counter"><strong id="post-count">0</strong><span>drafts</span></div>
+      </div>
+      <label class="sr-only" for="draft-input">Draft posts</label>
+      <textarea id="draft-input" spellcheck="true" placeholder="Coffee at Central Perk on 5th.\n\nLunch at Central Perk again.\n\nWorking from Central Perk today."></textarea>
+      <div class="input-footer">
+        <div class="input-actions">
+          <button class="button button-secondary" id="sample-button" type="button">Load sample sequence</button>
+          <label class="button button-secondary file-button" for="csv-file">Import CSV</label>
+          <input id="csv-file" type="file" accept=".csv,text/csv" hidden>
+          <button class="text-button" id="clear-button" type="button">Clear</button>
+        </div>
+        <span class="hint">Up to 5,000 drafts · 10,000 characters per text field</span>
+      </div>
+      <div class="analyze-row">
+        <div class="privacy-note"><span class="lock" aria-hidden="true">⌑</span><span>Your drafts are processed locally and are not saved by this application.</span></div>
+        <button class="button button-primary" id="analyze-button" type="button"><span>Analyze sequence</span><span aria-hidden="true">→</span></button>
+      </div>
+      <p class="error-message" id="input-error" role="alert" hidden></p>
+    </section>
+
+    <section class="results-section" id="results-section" hidden aria-live="polite">
+      <div class="results-header"><div><div class="eyebrow">02 / ANALYSIS</div><h2>Privacy exposure review</h2><p id="result-summary"></p></div><button class="button button-secondary" id="export-button" type="button">Export JSON ↓</button></div>
+      <div class="metric-grid">
+        <article class="metric-card"><span class="metric-label">SCREENING SCORE</span><strong id="risk-score">0<span>/100</span></strong><span id="risk-level" class="risk-label">Low</span></article>
+        <article class="metric-card"><span class="metric-label">FINDINGS</span><strong id="finding-count">0</strong><span class="metric-sub">Evidence-linked concerns</span></article>
+        <article class="metric-card"><span class="metric-label">DRAFTS REVIEWED</span><strong id="reviewed-count">0</strong><span class="metric-sub">Across the sequence</span></article>
+        <article class="metric-card"><span class="metric-label">SUGGESTIONS</span><strong id="rewrite-count">0</strong><span class="metric-sub">Drafts needing review</span></article>
+      </div>
+      <div class="report-grid">
+        <section class="report-panel"><div class="panel-heading"><div><div class="eyebrow">03 / FINDINGS</div><h3>What a viewer might infer</h3></div><span class="panel-count" id="shown-count">0</span></div><div id="findings-list" class="findings-list"></div><div class="findings-pagination"><button class="button button-secondary" id="previous-findings" type="button" disabled>← Previous</button><span id="finding-page-label">Page 1</span><button class="button button-secondary" id="next-findings" type="button" disabled>Next →</button></div></section>
+        <section class="report-panel"><div class="panel-heading"><div><div class="eyebrow">04 / RECOMMENDATIONS</div><h3>Reduce the exposure</h3></div><span class="panel-count" id="recommendation-count">0</span></div><div id="recommendations-list" class="recommendations-list"></div><div class="findings-pagination"><button class="button button-secondary" id="previous-recommendations" type="button" disabled>← Previous</button><span id="recommendation-page-label">Page 1</span><button class="button button-secondary" id="next-recommendations" type="button" disabled>Next →</button></div></section>
+      </div>
+      <details class="detail-panel"><summary>Context notes, data quality and limitations</summary><div id="context-notes"></div><ul id="limitations-list"></ul></details>
+      <div class="report-footnote"><strong>Important:</strong> Scores are screening priorities, not probabilities or guarantees. Review the evidence and suggested edits yourself before publishing.</div>
+    </section>
+
+    <section class="method-strip">
+      <div><span class="method-number">01</span><div><strong>Normalize</strong><p>Standardize supplied drafts and metadata.</p></div></div>
+      <div><span class="method-number">02</span><div><strong>Connect</strong><p>Compare entities, subjects, places and time clues.</p></div></div>
+      <div><span class="method-number">03</span><div><strong>Explain</strong><p>Link each concern to its supporting drafts.</p></div></div>
+      <div><span class="method-number">04</span><div><strong>Generalize</strong><p>Suggest local edits for your review.</p></div></div>
+    </section>
+
+    <footer class="footer"><span>Cyber Sentinel Enterprise v2.0</span><span>Local-first · Explainable · English-centered</span><a href="/api/health" target="_blank" rel="noopener">System health ↗</a></footer>
+  </main>
+</body>
+</html>

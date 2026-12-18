@@ -1,0 +1,12 @@
+{
+  "product": "Cyber Sentinel Enterprise v2.0",
+  "version": "2.0.0",
+  "description": "Small illustrative sample sequence; not a benchmark or representative dataset.",
+  "posts": [
+    {"id": "S1", "text": "Coffee at Central Perk on 5th."},
+    {"id": "S2", "text": "Lunch at Central Perk again."},
+    {"id": "S3", "text": "Working from Central Perk today."},
+    {"id": "S4", "text": "Gym Mon/Wed/Fri 6pm."},
+    {"id": "S5", "text": "My daughter and I visited Larkspur Library for storytime."}
+  ]
+}

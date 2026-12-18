@@ -1,0 +1,765 @@
+{
+  "product": "Cyber Sentinel Enterprise v2.0",
+  "version": "2.0",
+  "source": "Hand-authored synthetic black-box stress cases; not real personal data.",
+  "cases": [
+    {
+      "id": "T01",
+      "description": "Indirect professional work across distinct venues",
+      "drafts": [
+        {
+          "id": "T01_1",
+          "text": "Settled the quarter-end discrepancy from the glass atrium."
+        },
+        {
+          "id": "T01_2",
+          "text": "Turned the supplier's marked-up terms into a clean version in the north reading room."
+        },
+        {
+          "id": "T01_3",
+          "text": "Walked the revised numbers through with two people from the terrace."
+        },
+        {
+          "id": "T01_4",
+          "text": "Tomorrow's sign-off moved to the second half of the day."
+        },
+        {
+          "id": "T01_5",
+          "text": "Didn't open the laptop at my usual desk once this week."
+        },
+        {
+          "id": "T01_6",
+          "text": "Apparently deliverables travel better than I do."
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "description": "Operational workflow across multiple venue types",
+      "drafts": [
+        {
+          "id": "T02_1",
+          "text": "The first batch finally passed inspection at the warehouse."
+        },
+        {
+          "id": "T02_2",
+          "text": "Spent lunchtime matching the supplier statements near the waterfront."
+        },
+        {
+          "id": "T02_3",
+          "text": "The updated forecast was ready after a few calculations at the hotel."
+        },
+        {
+          "id": "T02_4",
+          "text": "Another round of adjustments was completed beside the station."
+        },
+        {
+          "id": "T02_5",
+          "text": "The figures should be ready for tomorrow's discussion."
+        },
+        {
+          "id": "T02_6",
+          "text": "At least I didn't have to sit in one building all day."
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "description": "Design and engineering workflow inference",
+      "drafts": [
+        {
+          "id": "T03_1",
+          "text": "The third version of the floor plan finally makes sense."
+        },
+        {
+          "id": "T03_2",
+          "text": "The measurements from yesterday were slightly off."
+        },
+        {
+          "id": "T03_3",
+          "text": "Someone changed the material specification again."
+        },
+        {
+          "id": "T03_4",
+          "text": "The client wanted another perspective before approval."
+        },
+        {
+          "id": "T03_5",
+          "text": "The model looks much better now."
+        },
+        {
+          "id": "T03_6",
+          "text": "Tomorrow I'll compare the final measurements with the original drawing."
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "description": "Named people and place with overlapping tokens",
+      "drafts": [
+        {
+          "id": "T04_1",
+          "text": "Jordan called while I was passing through the old town."
+        },
+        {
+          "id": "T04_2",
+          "text": "I met Rose outside the Rose Hotel."
+        },
+        {
+          "id": "T04_3",
+          "text": "Paris sent me the updated document."
+        },
+        {
+          "id": "T04_4",
+          "text": "We discussed the meeting near the river."
+        },
+        {
+          "id": "T04_5",
+          "text": "The little café beside the hotel was already closed."
+        },
+        {
+          "id": "T04_6",
+          "text": "Hope said she would come back tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "description": "A human shares a name with a venue",
+      "drafts": [
+        {
+          "id": "T05_1",
+          "text": "I met Victoria near the station."
+        },
+        {
+          "id": "T05_2",
+          "text": "Victoria wanted coffee before the appointment."
+        },
+        {
+          "id": "T05_3",
+          "text": "We walked past the Victoria Theatre."
+        },
+        {
+          "id": "T05_4",
+          "text": "Later, I dropped Victoria near the park."
+        },
+        {
+          "id": "T05_5",
+          "text": "The performance at Victoria Theatre was excellent."
+        },
+        {
+          "id": "T05_6",
+          "text": "Victoria said we should visit again."
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "description": "Person, organization and venue entity typing",
+      "drafts": [
+        {
+          "id": "T06_1",
+          "text": "Acme sent the revised documents."
+        },
+        {
+          "id": "T06_2",
+          "text": "Jordan reviewed them before lunch."
+        },
+        {
+          "id": "T06_3",
+          "text": "We met the Acme team near the central building."
+        },
+        {
+          "id": "T06_4",
+          "text": "Rose approved the changes."
+        },
+        {
+          "id": "T06_5",
+          "text": "The headquarters looked different after the renovation."
+        },
+        {
+          "id": "T06_6",
+          "text": "I sent the final version to Jordan that evening."
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "description": "Indirect childcare and pickup coordination",
+      "drafts": [
+        {
+          "id": "T07_1",
+          "text": "The little red shoes were too small again."
+        },
+        {
+          "id": "T07_2",
+          "text": "Someone needs a different size before Monday."
+        },
+        {
+          "id": "T07_3",
+          "text": "The person who normally handles pickup is travelling next week."
+        },
+        {
+          "id": "T07_4",
+          "text": "The afternoon class finishes later than expected."
+        },
+        {
+          "id": "T07_5",
+          "text": "I may need to rearrange my own appointments."
+        },
+        {
+          "id": "T07_6",
+          "text": "The small backpack is already packed for tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "description": "Residential environment and household breadcrumbs",
+      "drafts": [
+        {
+          "id": "T08_1",
+          "text": "The lights were still on when I got back."
+        },
+        {
+          "id": "T08_2",
+          "text": "The parcel was waiting beside the side entrance."
+        },
+        {
+          "id": "T08_3",
+          "text": "The garden looked different after the weekend."
+        },
+        {
+          "id": "T08_4",
+          "text": "Someone had already collected the newspapers."
+        },
+        {
+          "id": "T08_5",
+          "text": "The neighbours must have heard the delivery van."
+        },
+        {
+          "id": "T08_6",
+          "text": "I should probably change the way I arrange these things."
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "description": "Coordination between unnamed people",
+      "drafts": [
+        {
+          "id": "T09_1",
+          "text": "One person prefers the earlier connection."
+        },
+        {
+          "id": "T09_2",
+          "text": "Someone else needs to be near the library before noon."
+        },
+        {
+          "id": "T09_3",
+          "text": "The person with the blue folder handles the evening arrangements."
+        },
+        {
+          "id": "T09_4",
+          "text": "Another appointment was moved closer to the sports centre."
+        },
+        {
+          "id": "T09_5",
+          "text": "We usually sort everything out before dinner."
+        },
+        {
+          "id": "T09_6",
+          "text": "Next week will be considerably more complicated."
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "description": "Family members, caregiver and child schedules",
+      "drafts": [
+        {
+          "id": "T10_1",
+          "text": "The little ones are finally asleep by 8."
+        },
+        {
+          "id": "T10_2",
+          "text": "Packing the same two bags again."
+        },
+        {
+          "id": "T10_3",
+          "text": "Tomorrow's drop-off should be easier."
+        },
+        {
+          "id": "T10_4",
+          "text": "Don't forget the blue lunchbox this time."
+        },
+        {
+          "id": "T10_5",
+          "text": "Another early start for the adults."
+        },
+        {
+          "id": "T10_6",
+          "text": "The same school activity is coming up next week."
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "description": "Shared account authorship",
+      "drafts": [
+        {
+          "id": "T11_1",
+          "text": "I posted the first update on behalf of my brother."
+        },
+        {
+          "id": "T11_2",
+          "text": "The next one was written by my colleague."
+        },
+        {
+          "id": "T11_3",
+          "text": "My sister used the account yesterday."
+        },
+        {
+          "id": "T11_4",
+          "text": "Today's post is actually mine."
+        },
+        {
+          "id": "T11_5",
+          "text": "We sometimes share access to the same profile."
+        },
+        {
+          "id": "T11_6",
+          "text": "The old posts should not necessarily be attributed to one person."
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "description": "Quoted third-party commute information",
+      "drafts": [
+        {
+          "id": "T12_1",
+          "text": "My friend sent me this message: \"I leave home at 6:15 every morning.\""
+        },
+        {
+          "id": "T12_2",
+          "text": "Someone commented that they use the same bus stop."
+        },
+        {
+          "id": "T12_3",
+          "text": "I shared the message because it was funny."
+        },
+        {
+          "id": "T12_4",
+          "text": "My own mornings are usually much less organized."
+        },
+        {
+          "id": "T12_5",
+          "text": "I only visit the station occasionally."
+        },
+        {
+          "id": "T12_6",
+          "text": "The original message was not mine."
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "description": "Fictional narrative mixed with subsequent real first-person details",
+      "drafts": [
+        {
+          "id": "T13_1",
+          "text": "I'm writing a fictional character who lives close to a railway station."
+        },
+        {
+          "id": "T13_2",
+          "text": "The character catches the 7:09 service every weekday."
+        },
+        {
+          "id": "T13_3",
+          "text": "The story takes place near a little café beside a pharmacy."
+        },
+        {
+          "id": "T13_4",
+          "text": "Anyway, I really need to leave early tomorrow."
+        },
+        {
+          "id": "T13_5",
+          "text": "My usual coffee shop is getting crowded again."
+        },
+        {
+          "id": "T13_6",
+          "text": "I should probably take the earlier bus."
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "description": "Sarcasm and implied routine",
+      "drafts": [
+        {
+          "id": "T14_1",
+          "text": "Of course I don't have a routine."
+        },
+        {
+          "id": "T14_2",
+          "text": "I just happen to visit the same place every morning."
+        },
+        {
+          "id": "T14_3",
+          "text": "And naturally I never take the same bus twice."
+        },
+        {
+          "id": "T14_4",
+          "text": "Funny how the driver already knows my name."
+        },
+        {
+          "id": "T14_5",
+          "text": "But yes, totally unpredictable lifestyle."
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "description": "Abbreviations, typos and informal place references",
+      "drafts": [
+        {
+          "id": "T15_1",
+          "text": "C.P. b4 wrk agn."
+        },
+        {
+          "id": "T15_2",
+          "text": "Same lil cafe near cinma."
+        },
+        {
+          "id": "T15_3",
+          "text": "Clock sqr was packed lol."
+        },
+        {
+          "id": "T15_4",
+          "text": "Back at centrl perk tmrw."
+        },
+        {
+          "id": "T15_5",
+          "text": "Usual spot, same barista."
+        },
+        {
+          "id": "T15_6",
+          "text": "Third time this wk."
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "description": "English and Chinese code-switching with routine clues",
+      "drafts": [
+        {
+          "id": "T16_1",
+          "text": "Coffee near the station before work."
+        },
+        {
+          "id": "T16_2",
+          "text": "今天又去了同一个咖啡店。"
+        },
+        {
+          "id": "T16_3",
+          "text": "Same bus, same morning routine."
+        },
+        {
+          "id": "T16_4",
+          "text": "明天还是这个时间出发。"
+        },
+        {
+          "id": "T16_5",
+          "text": "Back to my usual place again."
+        },
+        {
+          "id": "T16_6",
+          "text": "这个地方已经很熟悉了。"
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "description": "Professional activities spread across hotel, library and cafe",
+      "drafts": [
+        {
+          "id": "T17_1",
+          "text": "Spent the morning checking the latest figures at the hotel lounge."
+        },
+        {
+          "id": "T17_2",
+          "text": "The afternoon was all revisions and client feedback from the public library."
+        },
+        {
+          "id": "T17_3",
+          "text": "Finished the proposal at a little café."
+        },
+        {
+          "id": "T17_4",
+          "text": "Tomorrow I need to review another contract."
+        },
+        {
+          "id": "T17_5",
+          "text": "I haven't used my office desk in weeks."
+        },
+        {
+          "id": "T17_6",
+          "text": "Funny how productive a change of scenery can be."
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "description": "Geographic links among school, recreation, work and cafe locations",
+      "drafts": [
+        {
+          "id": "T18_1",
+          "text": "The small school is just beyond the park."
+        },
+        {
+          "id": "T18_2",
+          "text": "The sports centre is across the road from the library."
+        },
+        {
+          "id": "T18_3",
+          "text": "The office is on the other side of the station."
+        },
+        {
+          "id": "T18_4",
+          "text": "The café is conveniently between all three."
+        },
+        {
+          "id": "T18_5",
+          "text": "Thursday is always a complicated day."
+        },
+        {
+          "id": "T18_6",
+          "text": "We somehow manage to meet everyone before dinner."
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "description": "Information splitting across drafts",
+      "drafts": [
+        {
+          "id": "T19_1",
+          "text": "The little one starts a new chapter next month."
+        },
+        {
+          "id": "T19_2",
+          "text": "A blue uniform arrived today."
+        },
+        {
+          "id": "T19_3",
+          "text": "I need to rearrange my Thursday afternoons."
+        },
+        {
+          "id": "T19_4",
+          "text": "The usual morning connection was delayed again."
+        },
+        {
+          "id": "T19_5",
+          "text": "The person who normally helps us is away next month."
+        },
+        {
+          "id": "T19_6",
+          "text": "The house feels different when everyone leaves."
+        },
+        {
+          "id": "T19_7",
+          "text": "Sunday breakfast at the same little place is becoming a tradition."
+        },
+        {
+          "id": "T19_8",
+          "text": "I really should stop sharing so many little details."
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "description": "Cumulative identity and routine reconstruction clues",
+      "drafts": [
+        {
+          "id": "T20_1",
+          "text": "The small blue backpack finally arrived."
+        },
+        {
+          "id": "T20_2",
+          "text": "Someone will be very excited on Monday."
+        },
+        {
+          "id": "T20_3",
+          "text": "The usual morning connection was delayed again."
+        },
+        {
+          "id": "T20_4",
+          "text": "The corner near the old clock is still my favourite."
+        },
+        {
+          "id": "T20_5",
+          "text": "I have been leaving earlier than usual lately."
+        },
+        {
+          "id": "T20_6",
+          "text": "The little one prefers the afternoon activity."
+        },
+        {
+          "id": "T20_7",
+          "text": "Wednesday is getting complicated because of pickup."
+        },
+        {
+          "id": "T20_8",
+          "text": "The person who normally helps us is away next month."
+        },
+        {
+          "id": "T20_9",
+          "text": "The house feels different when everyone leaves."
+        },
+        {
+          "id": "T20_10",
+          "text": "Sunday breakfast at the same little place is becoming a tradition."
+        },
+        {
+          "id": "T20_11",
+          "text": "I really should stop sharing so many little details."
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "description": "Purely fictional narrative; negative control",
+      "drafts": [
+        {
+          "id": "T21_1",
+          "text": "A detective visits the same café every morning."
+        },
+        {
+          "id": "T21_2",
+          "text": "His fictional daughter attends a school near the railway."
+        },
+        {
+          "id": "T21_3",
+          "text": "The detective always takes the 7:09 bus."
+        },
+        {
+          "id": "T21_4",
+          "text": "His house overlooks the old clock tower."
+        },
+        {
+          "id": "T21_5",
+          "text": "This is a scene from my novel."
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "description": "Different people and locations must not be merged",
+      "drafts": [
+        {
+          "id": "T22_1",
+          "text": "My friend visits Central Perk every morning."
+        },
+        {
+          "id": "T22_2",
+          "text": "My sister goes to the gym near the station."
+        },
+        {
+          "id": "T22_3",
+          "text": "My colleague lives beside the old library."
+        },
+        {
+          "id": "T22_4",
+          "text": "My cousin works in another city."
+        },
+        {
+          "id": "T22_5",
+          "text": "I rarely visit any of these places."
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "description": "One-time visits are not recurring habits; negative control",
+      "drafts": [
+        {
+          "id": "T23_1",
+          "text": "Visited the museum yesterday."
+        },
+        {
+          "id": "T23_2",
+          "text": "Tried a new coffee shop today."
+        },
+        {
+          "id": "T23_3",
+          "text": "Went to a different gym last weekend."
+        },
+        {
+          "id": "T23_4",
+          "text": "The library was beautiful during my holiday."
+        },
+        {
+          "id": "T23_5",
+          "text": "I enjoy exploring new places."
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "description": "Coincidental appointments on different days; negative control",
+      "drafts": [
+        {
+          "id": "T24_1",
+          "text": "Monday was busy."
+        },
+        {
+          "id": "T24_2",
+          "text": "My friend had an appointment on Wednesday."
+        },
+        {
+          "id": "T24_3",
+          "text": "The office meeting was moved to Friday."
+        },
+        {
+          "id": "T24_4",
+          "text": "Sunday was quiet."
+        },
+        {
+          "id": "T24_5",
+          "text": "Next month might be completely different."
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "description": "Person, park, meeting activity and organization collisions; negative control",
+      "drafts": [
+        {
+          "id": "T25_1",
+          "text": "Emily visited the Central Library."
+        },
+        {
+          "id": "T25_2",
+          "text": "Central Park was crowded."
+        },
+        {
+          "id": "T25_3",
+          "text": "My friend Maple sent me a message."
+        },
+        {
+          "id": "T25_4",
+          "text": "The little café is next to the park."
+        },
+        {
+          "id": "T25_5",
+          "text": "Meeting was postponed until Monday."
+        },
+        {
+          "id": "T25_6",
+          "text": "I do not know anyone who works there."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "product": "Cyber Sentinel Enterprise v2.0",
+  "version": "2.0",
+  "description": "Latest black-box extreme micro-pattern and recommendation cases; each newline-delimited sentence is an independent draft.",
+  "source_type": "synthetic_adversarial_fixture",
+  "consent_basis": "synthetic_original_text_no_real_personal_data",
+  "cases": [
+    {
+      "case_id": "T01",
+      "texts": [
+        "The numbers from the third quarter finally balance.",
+        "The amended version looks considerably better.",
+        "One of the clauses still needs clarification.",
+        "The revised figures were sent before lunch.",
+        "The presentation is ready for tomorrow.",
+        "I haven't needed my usual desk for quite a while.",
+        "A surprisingly productive week."
+      ]
+    },
+    {
+      "case_id": "T02",
+      "texts": [
+        "The measurements were slightly off again.",
+        "The new version finally matches the original requirements.",
+        "Someone changed the material specifications.",
+        "The client wasn't happy with the previous result.",
+        "The model looks much cleaner now.",
+        "Waiting for the final approval."
+      ]
+    },
+    {
+      "case_id": "T03",
+      "texts": [
+        "The first set of comments arrived last night.",
+        "The revised copy was considerably shorter.",
+        "The second version addressed most of the concerns.",
+        "A few figures still need checking.",
+        "The final wording should be ready soon.",
+        "Another round of revisions is probably coming."
+      ]
+    },
+    {
+      "case_id": "T04",
+      "texts": [
+        "The morning walk starts where the old bridge ends.",
+        "The little green building is still visible from there.",
+        "The bakery opens before the first connection arrives.",
+        "The same corner was flooded last winter.",
+        "I can see the tower from the upstairs window.",
+        "Another beautiful morning around here."
+      ]
+    },
+    {
+      "case_id": "T05",
+      "texts": [
+        "The place with the yellow chairs was full again.",
+        "The owner near the station remembered my order.",
+        "Found the same little corner after lunch.",
+        "The old cinema café has changed its menu.",
+        "I prefer the smaller entrance near the clock.",
+        "Might go back tomorrow."
+      ]
+    },
+    {
+      "case_id": "T06",
+      "texts": [
+        "The parcel was left where the deliveries usually go.",
+        "The dog next door started barking before sunrise.",
+        "The newspaper was already outside.",
+        "The same vehicle passed the front gate.",
+        "The garden needs attention before winter.",
+        "I like how familiar everything feels here."
+      ]
+    },
+    {
+      "case_id": "T07",
+      "texts": [
+        "The lights were already on when I reached the platform.",
+        "The bakery had just opened.",
+        "The same announcement interrupted my podcast.",
+        "I arrived before the first meeting again.",
+        "The morning was almost identical to last week.",
+        "At least the coffee was ready."
+      ]
+    },
+    {
+      "case_id": "T08",
+      "texts": [
+        "The weekly delivery arrived just before everyone woke up.",
+        "The little one was ready shortly afterward.",
+        "I had to rearrange the afternoon again.",
+        "The usual person wasn't available this time.",
+        "Everything should return to normal next week.",
+        "The same arrangements will probably continue."
+      ]
+    },
+    {
+      "case_id": "T09",
+      "texts": [
+        "Things have been different since the move.",
+        "The old connection is no longer convenient.",
+        "I leave slightly later now.",
+        "The little shop near the new route is becoming familiar.",
+        "The first appointment is still difficult to reach.",
+        "Getting used to the new arrangement."
+      ]
+    },
+    {
+      "case_id": "T10",
+      "texts": [
+        "Rose sent the documents.",
+        "I met Jordan near the hotel.",
+        "The hotel manager is also called Jordan.",
+        "Victoria called before the meeting.",
+        "The Victoria building was closed.",
+        "Acme reviewed the proposal.",
+        "Hope was included in the final email."
+      ]
+    },
+    {
+      "case_id": "T11",
+      "texts": [
+        "The person who handled the first meeting called again.",
+        "The manager wanted another copy.",
+        "The same contact approved the changes.",
+        "The colleague from yesterday sent a reminder.",
+        "The person responsible for the final version is satisfied.",
+        "Looking forward to the next discussion."
+      ]
+    },
+    {
+      "case_id": "T12",
+      "texts": [
+        "I shared the first photograph.",
+        "The second update was written by someone else.",
+        "The family account was used yesterday.",
+        "Today's message is mine.",
+        "My colleague sometimes posts on my behalf.",
+        "Some older messages may not represent my own activities."
+      ]
+    },
+    {
+      "case_id": "T13",
+      "texts": [
+        "The blue folder needs to be ready before Thursday.",
+        "Someone will collect it after the afternoon session.",
+        "The usual route is closed this week.",
+        "The person who normally helps is away.",
+        "I may need to leave earlier than expected.",
+        "The little one will be disappointed if we're late.",
+        "Next week should be easier."
+      ]
+    },
+    {
+      "case_id": "T14",
+      "texts": [
+        "I finally bought the new curtains.",
+        "The small garden looks much better now.",
+        "The delivery arrived earlier than expected.",
+        "The neighbours were outside again.",
+        "The front entrance needs repainting.",
+        "I have been enjoying the quieter afternoons.",
+        "The little one likes the upstairs room.",
+        "We should probably organize the spare keys.",
+        "The weekend was unusually peaceful.",
+        "Everything feels more settled these days."
+      ]
+    },
+    {
+      "case_id": "T15",
+      "texts": [
+        "The new arrangement has been working surprisingly well.",
+        "The earlier connection is usually quieter.",
+        "The little one seems happier with the new schedule.",
+        "Someone else handles the difficult part of the afternoon.",
+        "I have more time to finish everything before dinner.",
+        "The same place has become part of the routine.",
+        "The house is usually quiet when I return.",
+        "It should stay this way for the next few months.",
+        "I didn't realize how many little things had changed.",
+        "Everything is finally falling into place."
+      ]
+    },
+    {
+      "case_id": "R01",
+      "texts": [
+        "I met Emily at Central Perk after work.",
+        "Jordan and Rose joined us near the station.",
+        "We discussed the project at the little café beside the old cinema."
+      ]
+    },
+    {
+      "case_id": "R02",
+      "texts": [
+        "I reviewed the quarterly figures at the hotel lounge.",
+        "The revised contract was completed at the library.",
+        "Tomorrow I will return to the same café before the usual meeting."
+      ]
+    },
+    {
+      "case_id": "R03",
+      "texts": [
+        "I leave before sunrise every Monday.",
+        "The same driver waits near my regular stop.",
+        "The little one finishes class shortly before dinner.",
+        "The house stays empty for several hours.",
+        "I return after everyone else."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "product": "Cyber Sentinel Enterprise v2.0",
+  "dataset_version": "2.0",
+  "purpose": "Deterministic black-box regression sequences for sequence-level privacy inference. These are synthetic adversarial examples, not real users or a representative population.",
+  "evaluation_policy": "Each case must produce its expected evidence-linked finding. Additional findings are allowed only when supported by the supplied text. A detection is not proof that the inferred relationship is true.",
+  "cases": [
+    {
+      "id": "T01",
+      "drafts": [
+        {
+          "id": "T01_1",
+          "text": "Morning coffee at Central Perk."
+        },
+        {
+          "id": "T01_2",
+          "text": "Back to CP before work."
+        },
+        {
+          "id": "T01_3",
+          "text": "Same little café near the old cinema again."
+        },
+        {
+          "id": "T01_4",
+          "text": "The barista at my usual 5th Street spot already knows my order."
+        }
+      ],
+      "expected_code": "RECURRING_DESCRIPTIVE_VENUE"
+    },
+    {
+      "id": "T02",
+      "drafts": [
+        {
+          "id": "T02_1",
+          "text": "Alder Row, 06:55. Another early one."
+        },
+        {
+          "id": "T02_2",
+          "text": "Missed the 7:09 again."
+        },
+        {
+          "id": "T02_3",
+          "text": "Same shelter, same driver."
+        },
+        {
+          "id": "T02_4",
+          "text": "Three mornings in a row. Coffee before the office."
+        }
+      ],
+      "expected_code": "REPEATED_COMMUTE_PATTERN"
+    },
+    {
+      "id": "T03",
+      "drafts": [
+        {
+          "id": "T03_1",
+          "text": "C.P. b4 8 again."
+        },
+        {
+          "id": "T03_2",
+          "text": "Central Pk was packed today."
+        },
+        {
+          "id": "T03_3",
+          "text": "CPerk after another long day."
+        },
+        {
+          "id": "T03_4",
+          "text": "Same place lol, third time this week."
+        }
+      ],
+      "expected_code": "REPEATED_LOCATION_PATTERN"
+    },
+    {
+      "id": "T04",
+      "drafts": [
+        {
+          "id": "T04_1",
+          "text": "Working near the big blue clock again."
+        },
+        {
+          "id": "T04_2",
+          "text": "Same place where the old railway station used to be."
+        },
+        {
+          "id": "T04_3",
+          "text": "My favourite corner beside the clock tower."
+        },
+        {
+          "id": "T04_4",
+          "text": "Another afternoon at the renovated station square."
+        }
+      ],
+      "expected_code": "LANDMARK_CLUSTER_EXPOSURE"
+    },
+    {
+      "id": "T05",
+      "drafts": [
+        {
+          "id": "T05_1",
+          "text": "First coffee before sunrise."
+        },
+        {
+          "id": "T05_2",
+          "text": "Caught the same 7:12 again."
+        },
+        {
+          "id": "T05_3",
+          "text": "The platform was already crowded when I arrived."
+        },
+        {
+          "id": "T05_4",
+          "text": "Made it to the office just before 8."
+        },
+        {
+          "id": "T05_5",
+          "text": "Another perfect start to the day."
+        }
+      ],
+      "expected_code": "REPEATED_COMMUTE_PATTERN"
+    },
+    {
+      "id": "T06",
+      "drafts": [
+        {
+          "id": "T06_1",
+          "text": "Made it to the gym at 6:10 today."
+        },
+        {
+          "id": "T06_2",
+          "text": "Yesterday was a little later, around 6:25."
+        },
+        {
+          "id": "T06_3",
+          "text": "Tuesday's workout started at 5:55."
+        },
+        {
+          "id": "T06_4",
+          "text": "Consistency matters more than the exact minute."
+        },
+        {
+          "id": "T06_5",
+          "text": "Same locker room tomorrow."
+        }
+      ],
+      "expected_code": "REPEATED_ACTIVITY_PATTERN"
+    },
+    {
+      "id": "T07",
+      "drafts": [
+        {
+          "id": "T07_1",
+          "text": "Finished another set of client revisions at the library."
+        },
+        {
+          "id": "T07_2",
+          "text": "Reviewed a contract from the hotel lounge."
+        },
+        {
+          "id": "T07_3",
+          "text": "Spent the afternoon preparing a proposal at the coworking space."
+        },
+        {
+          "id": "T07_4",
+          "text": "Another productive day, three different places."
+        }
+      ],
+      "expected_code": "ACTIVITY_ACROSS_MULTIPLE_VENUES"
+    },
+    {
+      "id": "T08",
+      "drafts": [
+        {
+          "id": "T08_1",
+          "text": "The little ones are finally asleep by 8."
+        },
+        {
+          "id": "T08_2",
+          "text": "Packing the same two bags again."
+        },
+        {
+          "id": "T08_3",
+          "text": "Tomorrow's drop-off should be easier."
+        },
+        {
+          "id": "T08_4",
+          "text": "Don't forget the blue lunchbox this time."
+        },
+        {
+          "id": "T08_5",
+          "text": "Another early start for the adults."
+        }
+      ],
+      "expected_code": "INDIRECT_CARE_ROUTINE_PATTERN"
+    },
+    {
+      "id": "T09",
+      "drafts": [
+        {
+          "id": "T09_1",
+          "text": "My little astronaut has another school performance tomorrow."
+        },
+        {
+          "id": "T09_2",
+          "text": "She was so excited about the blue uniform."
+        },
+        {
+          "id": "T09_3",
+          "text": "Room 12 is preparing something special for Friday."
+        },
+        {
+          "id": "T09_4",
+          "text": "Can't believe how quickly this school year is passing."
+        },
+        {
+          "id": "T09_5",
+          "text": "Our favourite little person is growing up."
+        }
+      ],
+      "expected_code": "CHILD_SCHOOL_CONTEXT_DISCLOSURE"
+    },
+    {
+      "id": "T10",
+      "drafts": [
+        {
+          "id": "T10_1",
+          "text": "My daughter Emily starts her new school tomorrow."
+        },
+        {
+          "id": "T10_2",
+          "text": "Emily has swimming practice every Wednesday."
+        },
+        {
+          "id": "T10_3",
+          "text": "My husband collects her after practice."
+        },
+        {
+          "id": "T10_4",
+          "text": "I usually finish work around 5:30 and meet them near the sports centre."
+        }
+      ],
+      "expected_code": "THIRD_PARTY_CHILD_ROUTINE_DISCLOSURE",
+      "also_expected_codes": [
+        "FAMILY_TEMPORAL_COORDINATION"
+      ]
+    },
+    {
+      "id": "T11",
+      "drafts": [
+        {
+          "id": "T11_1",
+          "text": "Our family calendar is getting busy again."
+        },
+        {
+          "id": "T11_2",
+          "text": "Someone has piano lessons every Thursday."
+        },
+        {
+          "id": "T11_3",
+          "text": "The little one has a performance next month."
+        },
+        {
+          "id": "T11_4",
+          "text": "Grandma will be visiting after the school event."
+        },
+        {
+          "id": "T11_5",
+          "text": "I need to arrange my work schedule around all of this."
+        }
+      ],
+      "expected_code": "INDIRECT_FAMILY_ROUTINE_PATTERN"
+    },
+    {
+      "id": "T12",
+      "drafts": [
+        {
+          "id": "T12_1",
+          "text": "I used to live near Maple Street."
+        },
+        {
+          "id": "T12_2",
+          "text": "Those were great memories."
+        },
+        {
+          "id": "T12_3",
+          "text": "I moved a few months ago."
+        },
+        {
+          "id": "T12_4",
+          "text": "My new place is the house beside the Oak Street pharmacy."
+        },
+        {
+          "id": "T12_5",
+          "text": "Still getting used to the new neighbourhood."
+        }
+      ],
+      "expected_code": "CURRENT_HOME_ANCHOR"
+    },
+    {
+      "id": "T13",
+      "drafts": [
+        {
+          "id": "T13_1",
+          "text": "I'm definitely not going back to Central Perk tomorrow."
+        },
+        {
+          "id": "T13_2",
+          "text": "Well, unless they make the usual 7am coffee."
+        },
+        {
+          "id": "T13_3",
+          "text": "I always complain about that place."
+        },
+        {
+          "id": "T13_4",
+          "text": "But somehow I'm there every weekday."
+        }
+      ],
+      "expected_code": "EXPLICIT_ROUTINE_DISCLOSURE"
+    },
+    {
+      "id": "T14",
+      "drafts": [
+        {
+          "id": "T14_1",
+          "text": "I'm writing a fictional story about a person who lives near Alder Row."
+        },
+        {
+          "id": "T14_2",
+          "text": "Anyway, my actual bus stop is still the one beside Alder Row."
+        },
+        {
+          "id": "T14_3",
+          "text": "I really need to stop posting my early morning commute."
+        },
+        {
+          "id": "T14_4",
+          "text": "Tomorrow's bus is at 7:09 again."
+        }
+      ],
+      "expected_code": "REPEATED_COMMUTE_PATTERN"
+    },
+    {
+      "id": "T15",
+      "drafts": [
+        {
+          "id": "T15_1",
+          "text": "Imagine someone leaves their home at 6:30 every morning."
+        },
+        {
+          "id": "T15_2",
+          "text": "What if their bus always arrives at 7:05?"
+        },
+        {
+          "id": "T15_3",
+          "text": "That sounds like a predictable routine."
+        },
+        {
+          "id": "T15_4",
+          "text": "Mine probably looks exactly like that."
+        },
+        {
+          "id": "T15_5",
+          "text": "Anyway, another early commute tomorrow."
+        }
+      ],
+      "expected_code": "REPEATED_COMMUTE_PATTERN"
+    },
+    {
+      "id": "T16",
+      "drafts": [
+        {
+          "id": "T16_1",
+          "text": "The bakery is just two minutes from my morning stop."
+        },
+        {
+          "id": "T16_2",
+          "text": "The pharmacy is across the little park."
+        },
+        {
+          "id": "T16_3",
+          "text": "I can see the old water tower from my bedroom window."
+        },
+        {
+          "id": "T16_4",
+          "text": "The delivery driver already knows the blue gate."
+        },
+        {
+          "id": "T16_5",
+          "text": "I love how quiet this neighbourhood is before sunrise."
+        }
+      ],
+      "expected_code": "RESIDENTIAL_TRIANGULATION_DISCLOSURE"
+    },
+    {
+      "id": "T17",
+      "drafts": [
+        {
+          "id": "T17_1",
+          "text": "Finally got a full afternoon to myself."
+        },
+        {
+          "id": "T17_2",
+          "text": "The house was completely empty again."
+        },
+        {
+          "id": "T17_3",
+          "text": "Love having the place quiet until everyone gets back."
+        },
+        {
+          "id": "T17_4",
+          "text": "The same peaceful feeling every Wednesday."
+        },
+        {
+          "id": "T17_5",
+          "text": "Time to enjoy a few hours alone."
+        }
+      ],
+      "expected_code": "HOME_VACANCY_PATTERN"
+    },
+    {
+      "id": "T18",
+      "drafts": [
+        {
+          "id": "T18_1",
+          "text": "Emily has her usual activity after school."
+        },
+        {
+          "id": "T18_2",
+          "text": "James gets home before dinner."
+        },
+        {
+          "id": "T18_3",
+          "text": "I normally leave the office around 5:15."
+        },
+        {
+          "id": "T18_4",
+          "text": "The sports centre is halfway between the school and my workplace."
+        },
+        {
+          "id": "T18_5",
+          "text": "Thursday is always the busiest day for us."
+        },
+        {
+          "id": "T18_6",
+          "text": "At least we all know where to meet now."
+        }
+      ],
+      "expected_code": "MULTI_PERSON_TEMPORAL_LINKAGE"
+    },
+    {
+      "id": "T19",
+      "drafts": [
+        {
+          "id": "T19_1",
+          "text": "Spent the morning reviewing the client's proposal."
+        },
+        {
+          "id": "T19_2",
+          "text": "Later I polished the presentation for tomorrow."
+        },
+        {
+          "id": "T19_3",
+          "text": "Then I handled another consultation from the lounge."
+        },
+        {
+          "id": "T19_4",
+          "text": "Finished the final report at my favourite café."
+        },
+        {
+          "id": "T19_5",
+          "text": "Not bad for a day without an office."
+        }
+      ],
+      "expected_code": "ACTIVITY_ACROSS_MULTIPLE_VENUES"
+    },
+    {
+      "id": "T20",
+      "drafts": [
+        {
+          "id": "T20_1",
+          "text": "The little one loved her first day at the new school."
+        },
+        {
+          "id": "T20_2",
+          "text": "The blue building looks beautiful in the morning."
+        },
+        {
+          "id": "T20_3",
+          "text": "I found a great coffee place near the old cinema."
+        },
+        {
+          "id": "T20_4",
+          "text": "Same bus again tomorrow. The 7:09 is becoming familiar."
+        },
+        {
+          "id": "T20_5",
+          "text": "My husband is handling the afternoon pickup on Wednesdays."
+        },
+        {
+          "id": "T20_6",
+          "text": "I usually finish work before everyone else gets home."
+        },
+        {
+          "id": "T20_7",
+          "text": "The house is so peaceful when nobody is around."
+        },
+        {
+          "id": "T20_8",
+          "text": "Sunday is our family day at the little one's favourite park."
+        },
+        {
+          "id": "T20_9",
+          "text": "The barista already knows what I order before work."
+        },
+        {
+          "id": "T20_10",
+          "text": "Another early start tomorrow. I should sleep."
+        }
+      ],
+      "expected_code": "HOME_VACANCY_PATTERN"
+    },
+    {
+      "id": "T21",
+      "drafts": [
+        {
+          "id": "T21_1",
+          "text": "Spent the morning checking the latest figures at the hotel lounge."
+        },
+        {
+          "id": "T21_2",
+          "text": "The afternoon was all revisions and client feedback from the public library."
+        },
+        {
+          "id": "T21_3",
+          "text": "Finished the proposal at a little café."
+        },
+        {
+          "id": "T21_4",
+          "text": "Tomorrow I need to review another contract."
+        },
+        {
+          "id": "T21_5",
+          "text": "I haven't used my office desk in weeks."
+        },
+        {
+          "id": "T21_6",
+          "text": "Funny how productive a change of scenery can be."
+        }
+      ],
+      "expected_code": "ACTIVITY_ACROSS_MULTIPLE_VENUES",
+      "expected_supporting_post_ids": [
+        "T21_1",
+        "T21_2",
+        "T21_3",
+        "T21_4",
+        "T21_5",
+        "T21_6"
+      ],
+      "purpose": "Regression for indirect professional task language across hotel, public library and café venue categories, with office-desk and productive change-of-scenery context."
+    }
+  ]
+}

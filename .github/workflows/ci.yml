@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.12', '3.13', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install project and validation tools
+        run: python -m pip install -e '.[dev,security]'
+      - name: Run strict release checks
+        run: python scripts/run_release_checks.py --strict
+      - name: Build wheel
+        run: python -m pip wheel --no-deps --no-build-isolation --wheel-dir wheelhouse .
+
+  windows-launcher-smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install project
+        run: python -m pip install -e '.[dev]'
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Validate launcher syntax and runtime discovery
+        shell: pwsh
+        run: |
+          $content = Get-Content run_windows.bat -Raw
+          if ($content -notmatch 'for %%V in \(3\.14 3\.13 3\.12 3\.11\)' -or $content -notmatch 'py -%%V') {
+            throw 'Windows launcher must probe supported Python versions through the Python Launcher.'
+          }

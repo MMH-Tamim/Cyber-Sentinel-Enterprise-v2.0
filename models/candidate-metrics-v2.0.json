@@ -1,0 +1,273 @@
+{
+  "product": "Cyber Sentinel Enterprise v2.0",
+  "model_type": "TF-IDF + one-vs-rest SGD logistic classifier (offline research candidate)",
+  "dataset_sha256": "0acaa47284b60c1149b1f6b65e0e392f5fc977a989a2313404f307b51c2b7409",
+  "rows_after_validation": 78000,
+  "train_rows": 58105,
+  "test_rows": 19895,
+  "train_split_components": 204,
+  "test_split_components": 69,
+  "train_source_groups": 204,
+  "test_source_groups": 69,
+  "group_overlap": false,
+  "template_overlap": false,
+  "split_seed": 89,
+  "labels": [
+    "none",
+    "location",
+    "exact_address",
+    "contact",
+    "routine",
+    "home_anchor",
+    "work_anchor",
+    "family_context",
+    "child_routine",
+    "travel_absence",
+    "third_party",
+    "cross_post_work",
+    "professional_workflow",
+    "indirect_coordination",
+    "residential_breadcrumbs",
+    "shared_account",
+    "entity_ambiguity",
+    "context_mix",
+    "professional_micro_workflow",
+    "local_area_breadcrumbs",
+    "subject_attribution",
+    "household_environment",
+    "context_time_transition",
+    "entity_role_collisions",
+    "micro_professional_sequence",
+    "environmental_commute",
+    "route_transition",
+    "dependent_event_coordination",
+    "spatial_relation_chain",
+    "functional_venue_aliases",
+    "third_party_routine",
+    "multi_role_coordination",
+    "contextual_entity_disambiguation",
+    "household_occupancy",
+    "contextual_authorship_switching"
+  ],
+  "micro_precision": 0.35008818342151676,
+  "micro_recall": 0.21950238753455642,
+  "micro_f1": 0.2698260681516266,
+  "macro_f1": 0.20566051222079504,
+  "per_label": {
+    "none": {
+      "precision": 1.0,
+      "recall": 0.8641755634638197,
+      "f1-score": 0.9271396754692969,
+      "support": 1686.0
+    },
+    "location": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 316.0
+    },
+    "exact_address": {
+      "precision": 0.875,
+      "recall": 0.7753846153846153,
+      "f1-score": 0.8221859706362153,
+      "support": 325.0
+    },
+    "contact": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 323.0
+    },
+    "routine": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 185.0
+    },
+    "home_anchor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 738.0
+    },
+    "work_anchor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 198.0
+    },
+    "family_context": {
+      "precision": 0.9292035398230089,
+      "recall": 0.8873239436619719,
+      "f1-score": 0.9077809798270894,
+      "support": 355.0
+    },
+    "child_routine": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 199.0
+    },
+    "travel_absence": {
+      "precision": 0.7201970443349753,
+      "recall": 0.5614439324116743,
+      "f1-score": 0.6309883470004316,
+      "support": 1302.0
+    },
+    "third_party": {
+      "precision": 0.5384615384615384,
+      "recall": 0.012477718360071301,
+      "f1-score": 0.024390243902439025,
+      "support": 561.0
+    },
+    "cross_post_work": {
+      "precision": 0.8923766816143498,
+      "recall": 1.0,
+      "f1-score": 0.943127962085308,
+      "support": 199.0
+    },
+    "professional_workflow": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 588.0
+    },
+    "indirect_coordination": {
+      "precision": 0.7986348122866894,
+      "recall": 0.4936708860759494,
+      "f1-score": 0.6101694915254238,
+      "support": 474.0
+    },
+    "residential_breadcrumbs": {
+      "precision": 0.09549549549549549,
+      "recall": 0.052947052947052944,
+      "f1-score": 0.06812339331619537,
+      "support": 1001.0
+    },
+    "shared_account": {
+      "precision": 0.1969439728353141,
+      "recall": 0.5021645021645021,
+      "f1-score": 0.28292682926829266,
+      "support": 462.0
+    },
+    "entity_ambiguity": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 740.0
+    },
+    "context_mix": {
+      "precision": 0.2196969696969697,
+      "recall": 0.3372093023255814,
+      "f1-score": 0.26605504587155965,
+      "support": 258.0
+    },
+    "professional_micro_workflow": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 227.0
+    },
+    "local_area_breadcrumbs": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 765.0
+    },
+    "subject_attribution": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 737.0
+    },
+    "household_environment": {
+      "precision": 0.488,
+      "recall": 0.32189973614775724,
+      "f1-score": 0.38791732909379967,
+      "support": 758.0
+    },
+    "context_time_transition": {
+      "precision": 0.019138755980861243,
+      "recall": 0.005121638924455826,
+      "f1-score": 0.00808080808080808,
+      "support": 781.0
+    },
+    "entity_role_collisions": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 270.0
+    },
+    "micro_professional_sequence": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 435.0
+    },
+    "environmental_commute": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 678.0
+    },
+    "route_transition": {
+      "precision": 0.4731182795698925,
+      "recall": 0.22,
+      "f1-score": 0.3003412969283277,
+      "support": 1000.0
+    },
+    "dependent_event_coordination": {
+      "precision": 1.0,
+      "recall": 0.004724409448818898,
+      "f1-score": 0.009404388714733543,
+      "support": 635.0
+    },
+    "spatial_relation_chain": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 687.0
+    },
+    "functional_venue_aliases": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 337.0
+    },
+    "third_party_routine": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 671.0
+    },
+    "multi_role_coordination": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 320.0
+    },
+    "contextual_entity_disambiguation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 348.0
+    },
+    "household_occupancy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 324.0
+    },
+    "contextual_authorship_switching": {
+      "precision": 0.023715415019762844,
+      "recall": 0.005928853754940711,
+      "f1-score": 0.009486166007905139,
+      "support": 1012.0
+    }
+  },
+  "created_at_utc": "2026-12-11T14:53:28.490058+00:00",
+  "split_method": "connected-component-disjoint by group_id and optional template_id",
+  "test_fraction": 0.25,
+  "split_search_attempts": 2000,
+  "disclaimer": "Offline multi-post-sequence baseline trained on synthetic examples. Template-family holdout is a stricter synthetic generalization check, but metrics are not real-world accuracy and do not validate the live rule analyzer."
+}

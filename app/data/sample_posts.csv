@@ -1,0 +1,6 @@
+id,text,created_at,posted_at,event_at,place_hint,platform,audience_visibility,deleted_previous
+S1,Coffee at Central Perk on 5th.,,,,,microblog,public,false
+S2,Lunch at Central Perk again.,,,,,microblog,public,false
+S3,Working from Central Perk today.,,,,,microblog,public,false
+S4,Gym Mon/Wed/Fri 6pm.,,,,,microblog,friends,false
+S5,My daughter and I visited Larkspur Library for storytime.,,,,,microblog,friends,false

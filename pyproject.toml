@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=75.0.0", "wheel>=0.44.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyber-sentinel-enterprise"
+version = "2.0.0"
+description = "Local-first, explainable multi-post social-media privacy review"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.15"
+
+authors = [
+    { name = "SAMIN MOHAMMAD ABDULLAH" },
+    { name = "TAMIM MD MAHAFUJ HASAN" },
+]
+
+keywords = ["privacy", "social-media", "security", "pattern-detection", "local-first"]
+
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Web Environment",
+  "Framework :: FastAPI",
+  "Intended Audience :: Education",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Security",
+]
+dependencies = [
+  "fastapi==0.167.0",
+  "uvicorn[standard]==0.56.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.28.0,<1.0",
+  "pytest>=9.0.0,<10.0",
+  "pytest-cov>=6.0.0,<8.0",
+  "ruff>=0.14.0,<1.0",
+]
+ml = [
+  "scikit-learn>=1.5.0,<2.0",
+  "joblib>=1.4.0,<2.0",
+]
+security = [
+  "bandit>=1.8.0,<2.0",
+  "pip-audit>=2.9.0,<3.0",
+]
+
+[project.scripts]
+cyber-sentinel = "app.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["app*", "cyber_sentinel*"]
+
+[tool.setuptools.package-data]
+app = ["static/**/*", "static/*", "data/*.csv", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+exclude = [".venv", "build", "dist", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.coverage.run]
+branch = true
+source = ["cyber_sentinel", "app"]
+omit = ["tests/*", "training/*"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+fail_under = 80
